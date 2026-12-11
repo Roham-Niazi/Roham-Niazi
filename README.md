@@ -16,7 +16,7 @@ I focus on building intelligent software systems that bridge the gap between mac
 - 💼 3+ years of professional experience as a Junior Software Developer at AIDPC.
 - 🧠 Passionate about Machine Learning, NLP, and AI Engineering.
 - ⚙️ Experienced in Python, backend development, and REST APIs.
-- 🏆 4× National Gold Medalist in technology competitions.
+- 🏆 5× National Gold Medalist in technology competitions.
 - 🌱 Continuously developing my expertise in intelligent software systems.
 
 ---
@@ -27,8 +27,8 @@ I focus on building intelligent software systems that bridge the gap between mac
 | :--- | :--- | :---: |
 | 🥇 National Gold Medal | Iran WorldSkills — IT Software Solutions for Business | 2025 |
 | 🥇 National First Place | MyCode National Programming League | 2025 |
-| 🥇 Gold Medal | KidCode — Python Programming League, Sharif University of Technology | 2025 |
-| 🥇 Gold Medal | KidCode — IoT League, Sharif University of Technology | 2025 |
+| 🥇 National Gold Medal | KidCode — Python Programming League, Sharif University of Technology | 2025 |
+| 🥇 National Gold Medal | KidCode — IoT League, Sharif University of Technology | 2025 |
 | 🥇 National First Place | Windows Programming with Algorithmic Thinking | 2024 |
 
 ---
@@ -72,28 +72,7 @@ I focus on building intelligent software systems that bridge the gap between mac
 
 ---
 
-## 🎯 Current Focus
-
-- Machine Learning & NLP Engineering
-- Model evaluation, validation, and optimization
-- Transformer models and fine-tuning
-- Large Language Models and AI-powered applications
-- Production-oriented intelligent systems
-- Scalable backend development
-
----
-
-## 🚀 Featured Project
-
-### [VazhehKav — Comment Intelligence](https://github.com/Roham-Niazi/vazheh-kav)
-
-An AI-powered comment analysis platform combining Natural Language Processing and backend engineering to transform unstructured Persian text into actionable insights.
-
-**Technologies:** Python, Django, Django REST Framework, Machine Learning, NLP.
-
----
-
-## 🤝 Let's Connect
+## 🤝🏻 Let's Connect
 
 I'm interested in collaborating on projects related to Artificial Intelligence, Machine Learning, NLP, and Python backend development.
 
