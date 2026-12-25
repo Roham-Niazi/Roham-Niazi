@@ -1,7 +1,7 @@
 
 # Hi, I'm Roham Niazi 👋🏻
 
-**AI-Focused Developer | Building End-to-End Intelligent Systems**
+**ML & AI-Focused Developer | Building End-to-End Intelligent Systems**
 
 Python developer with 3+ years of part-time professional software development experience, passionate about Artificial Intelligence, Machine Learning, Natural Language Processing, and Backend Engineering.
 
