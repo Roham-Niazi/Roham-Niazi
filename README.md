@@ -13,11 +13,11 @@ I focus on building intelligent software systems that bridge the gap between mac
 
 ## 👨‍💻 About Me
 
-- 💼 3+ years of professional experience as a Junior Software Developer at AIDPC.
-- 🧠 Passionate about Machine Learning, NLP, and AI Engineering.
-- ⚙️ Experienced in Python, backend development, and REST APIs.
+- 🎓 Computer Engineering student at Babol Noshirvani University of Technology.
+- 💼 3+ years of part-time professional experience as a Junior Software Developer at AIDPC.
 - 🏆 5× National Gold Medalist in technology competitions.
-- 🌱 Continuously developing my expertise in intelligent software systems.
+- 🧩 Strong algorithmic thinking and competitive problem-solving skills.
+- 🧠 Focused on ML model development, evaluation, and inference.
 
 ---
 
